@@ -10,7 +10,7 @@
 * -%> 删除紧随其后的换行符
 * _%> 将结束标签后面的空格符删除
 
-// include模版
+   //include模版
 *  <%- include('./template',{data:data}) %>
 
 ### 服务端渲染
@@ -23,16 +23,16 @@
 ...
 
 // server page.ejs
-<html>
-<head>
- <script>
-  // 这里可以对数据进行预处理
-  let dataStr = '<%- JSON.stringify(data) %>';
-  ...
- </script>
-</head>
-<body>
- // 引入模版
- <%- include('../template/base/header',{data:data}) %>
-</body>
-</html>
+`<html>`
+`<head>`
+ `<script>`
+  `// 这里可以对数据进行预处理`
+  `let dataStr = '<%- JSON.stringify(data) %>';`
+  `...`
+ `</script>`
+`</head>`
+`<body>`
+ `// 引入模版`
+ `<%- include('../template/base/header',{data:data}) %>`
+`</body>`
+`</html>`
