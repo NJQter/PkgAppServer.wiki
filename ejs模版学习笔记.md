@@ -1,7 +1,5 @@
 ## 语法
-https://ejs.bootcss.com
-***
-
+[https://ejs.bootcss.com](https://ejs.bootcss.com)
 * <% '脚本' 标签，用于流程控制，无输出。
 * <%_ 删除其前面的空格符
 * <%= 输出数据到模板（输出是转义 HTML 标签）
